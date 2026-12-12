@@ -1,1 +1,1 @@
-pub const Buffer = struct { data: []const u8, cap: i32 };
+pub const Buffer = struct { data: []u8, cap: i32 };
